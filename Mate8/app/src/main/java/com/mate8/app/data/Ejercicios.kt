@@ -145,10 +145,10 @@ object Ejercicios {
         val c = Random.nextInt(1, 10)
         val d = Random.nextInt(2, 10)
         return when (Random.nextInt(5)) {
-            0 -> fracEj("($a/$b) + ($c/$d)", a * d + c * b, b * d)
-            1 -> fracEj("($a/$b) − ($c/$d)", a * d - c * b, b * d)
-            2 -> fracEj("($a/$b) × ($c/$d)", a * c, b * d)
-            3 -> fracEj("($a/$b) ÷ ($c/$d)", a * d, b * c)
+            0 -> fracEj("($a/$b) + ($c/$d)", a.toLong() * d + c.toLong() * b, b.toLong() * d)
+            1 -> fracEj("($a/$b) − ($c/$d)", a.toLong() * d - c.toLong() * b, b.toLong() * d)
+            2 -> fracEj("($a/$b) × ($c/$d)", a.toLong() * c, b.toLong() * d)
+            3 -> fracEj("($a/$b) ÷ ($c/$d)", a.toLong() * d, b.toLong() * c)
         else -> fracEj("($a/$b)^2", a.toLong() * a, b.toLong() * b)
         }
     }
