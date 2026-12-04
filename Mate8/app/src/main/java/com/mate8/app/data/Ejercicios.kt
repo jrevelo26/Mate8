@@ -149,7 +149,7 @@ object Ejercicios {
             1 -> fracEj("($a/$b) − ($c/$d)", a * d - c * b, b * d)
             2 -> fracEj("($a/$b) × ($c/$d)", a * c, b * d)
             3 -> fracEj("($a/$b) ÷ ($c/$d)", a * d, b * c)
-            else -> fracEj("($a/$b)^2", a * a, b * b)
+        else -> fracEj("($a/$b)^2", a.toLong() * a, b.toLong() * b)
         }
     }
 
